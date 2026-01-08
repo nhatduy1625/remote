@@ -1,0 +1,10 @@
+C:\Users\Admin\source\repos\RemoteServer\RemoteClient\bin\Debug\RemoteClient.exe.config
+C:\Users\Admin\source\repos\RemoteServer\RemoteClient\bin\Debug\RemoteClient.exe
+C:\Users\Admin\source\repos\RemoteServer\RemoteClient\bin\Debug\RemoteClient.pdb
+C:\Users\Admin\source\repos\RemoteServer\RemoteClient\obj\Debug\RemoteClient.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\RemoteServer\RemoteClient\obj\Debug\RemoteClient.Properties.Resources.resources
+C:\Users\Admin\source\repos\RemoteServer\RemoteClient\obj\Debug\RemoteClient.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\RemoteServer\RemoteClient\obj\Debug\RemoteClient.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\RemoteServer\RemoteClient\obj\Debug\RemoteClient.exe
+C:\Users\Admin\source\repos\RemoteServer\RemoteClient\obj\Debug\RemoteClient.pdb
+C:\Users\Admin\source\repos\RemoteServer\RemoteClient\obj\Debug\RemoteClient.exe.config
